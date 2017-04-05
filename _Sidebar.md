@@ -1,5 +1,5 @@
 ## [Home](Home)
-## [Description of the metrics calculated by MSBuffer](DescriptionMetrics)
+## [Metrics calculated by MSBuffer](DescriptionMetrics)
 ## [Requirements](Requirements)
 ## How to use
 + [Installing ArcGIS for Desktop](Installation)
