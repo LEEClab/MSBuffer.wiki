@@ -2,8 +2,8 @@
 ## [Description of the metrics calculated by MSBuffer](DescriptionMetrics)
 ## [Requirements](Requirements)
 ## How to use
-### [Installing ArcGIS for Desktop](Installation)
-### [Adding MSBuffer as an ArcToolbox](AddToolbox)
-### [Running MSBuffer](Run)
++ [Installing ArcGIS for Desktop](Installation)
++ [Adding MSBuffer as an ArcToolbox](AddToolbox)
++ [Running MSBuffer](Run)
 
 ## [PDF Tutorial](https://github.com/LEEClab/MSBuffer/blob/master/Supplemental_Material%201_MSBuffer_tutorial.pdf)
