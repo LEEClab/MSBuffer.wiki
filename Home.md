@@ -15,9 +15,9 @@ Authors:
 
 Contributors:
 
-+ Camila Eboli
-+ Juliana Silveira dos Santos
-+ Alice C. Hughes
++ Camila Eboli <<casellace@gmail.com>>
++ Juliana Silveira dos Santos <<juliana.silveiradossantos@gmail.com>>
++ Alice C. Hughes <<ach_conservation@hotmail.com>>
 
 ## Citation
 
