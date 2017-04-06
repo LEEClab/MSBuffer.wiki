@@ -6,7 +6,7 @@
 + [Adding MSBuffer as an ArcToolbox](AddToolbox)
 + [Running MSBuffer](Run)
 + [MSBuffer outputs](Outputs)
-+ [PDF Tutorial](https://github.com/LEEClab/MSBuffer/blob/master/Supplemental_Material%201_MSBuffer_tutorial.pdf)
++ [PDF Tutorial](https://github.com/LEEClab/MSBuffer/blob/master/Supplemental_Material_1_MSBuffer_v_1_0_0_tutorial.pdf)
 
 ## [About the MSBuffer team](MSBufferTeam)
 ## [Contact us](ContactUs)
