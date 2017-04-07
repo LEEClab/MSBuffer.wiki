@@ -1,6 +1,6 @@
 Welcome to the MultiScale Buffer (MSBuffer) wiki!
 
-MSBuffer is a free and open source package built as an ArcToolbox in Python 2.7 to perform multi-scale spatial analyses for Conservation Unit buffer zones delimitation and management. MSBuffer tool performs area and length calculation and feature counting in buffers of multiple sizes around an area of interest.
+MSBuffer is a free and open source package built as an ArcToolbox in Python 2.7 to perform multi-scale spatial analyses for the delimitation and management of protected area buffer zones. MSBuffer tool performs area and length calculation and feature counting in buffers of multiple sizes around an area of interest.
 
 MSBuffer was developed and is maintained by the [Spatial Ecology and Conservation Lab (LEEC)](http://leec.eco.br/), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
 
